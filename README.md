@@ -30,22 +30,24 @@ Open the localhost address shown in your terminal. Try the app, find one problem
 
 ## 3. Submit through GitHub
 
-One private GitHub repository per team or solo participant. Name it `rewind-<team-name>` (use your own name if solo). If organizers assign you a repository, use that instead.
+The organizers have created one **private repository** for every team and solo participant. You do not need to create a new repository.
 
-1. Create an empty private repository on GitHub. Do not upload your solution to this download repository or make it public.
-2. Put the extracted project files directly at the root of your own repository (not inside another folder).
-3. If you are starting now, push the original starter first. Then save your changes with regular commits and pushes. You can use GitHub Desktop or the terminal.
-4. Give the organizer account **dhanushveerla** access to the private repository and share its link through the submission channel announced at the event. Do not share passwords or access tokens.
+1. The team leader (or solo participant) provides their GitHub username to the organizers and accepts the collaborator invitation at https://github.com/notifications.
+2. Use only the private repository link assigned to you by the organizers.
+3. In the extracted project folder, push the original starter first if you have not started making changes. Keep all project files at the repository root.
+4. Push your fixes regularly. You can use GitHub Desktop or the terminal.
 
-For a new empty repository, run these commands in your project folder (replace the URL with your own repo URL):
+For your assigned empty repository, run these commands in your project folder. Replace the example URL with your assigned repository URL.
 
 ```sh
 git init -b main
 git add .
 git commit -m "Initial starter"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
+git remote add origin https://github.com/dhanushveerla/rewind-2026-YOUR-TEAM.git
 git push -u origin main
 ```
+
+If your project already has Git set up, check `git remote -v` and use `git remote set-url origin YOUR-ASSIGNED-REPO-URL` instead of adding it again.
 
 When you're finished:
 
@@ -57,7 +59,7 @@ git tag -a final -m "submission"
 git push origin final
 ```
 
-If there is nothing left to commit, just push and create the final tag. Submit before the deadline announced by the organizers. If the tag is missing, the organizers use the last verified submission on main before the deadline. Do not force-push or move the final tag.
+If there is nothing left to commit, just push and create the final tag. Submit before the announced deadline. If the tag is missing, the organizers use the last verified submission on main before the deadline. Do not force-push or move the final tag. Do not push solutions to the public download workspace.
 
 ## 4. What to submit
 
